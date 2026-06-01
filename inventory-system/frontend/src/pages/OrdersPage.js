@@ -3,13 +3,11 @@ import {
   Box, Paper, Table, TableBody, TableCell, TableContainer, TableHead, TableRow,
   IconButton, Dialog, DialogTitle, DialogContent, DialogActions, Button,
   TextField, CircularProgress, Typography, Tooltip, Chip, MenuItem,
-  Select, FormControl, InputLabel, FormHelperText, Divider, IconButton as MuiIconButton,
-  Accordion, AccordionSummary, AccordionDetails
+  Select, FormControl, InputLabel, FormHelperText, Divider, IconButton as MuiIconButton
 } from '@mui/material';
 import DeleteIcon from '@mui/icons-material/Delete';
 import AddIcon from '@mui/icons-material/Add';
 import RemoveIcon from '@mui/icons-material/Remove';
-import ExpandMoreIcon from '@mui/icons-material/ExpandMore';
 import VisibilityIcon from '@mui/icons-material/Visibility';
 import toast from 'react-hot-toast';
 import { orderAPI, productAPI, customerAPI } from '../services/api';
